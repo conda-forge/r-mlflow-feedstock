@@ -3,7 +3,7 @@
 
 package:
   name: r-mlflow
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 6065bb72d40aaa1e1e6380dae50c089156716f1df77e6e5e9c658d495f69afde
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
